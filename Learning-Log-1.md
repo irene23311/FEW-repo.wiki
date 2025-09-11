@@ -1,0 +1,3 @@
+I read Khan Academy – Intro to HTML/CSS and MDN’s Getting Started with CSS. Big picture: HTML is the structure, CSS is the look. Using tags like header, nav, main, and footer makes the page easier to understand. In CSS, the box model explains most spacing stuff. The cascade just means the most specific or latest rule wins, and some things (like text styles) pass down to children while layout stuff usually doesn’t.
+
+What stood out to me is that naming classes by purpose (like .site-header) is better than naming by style (like .blue-top). Tiny type tweaks—line-height, letter-spacing, and a simple scale—make a big difference in readability. It felt less like “design magic” and more like gentle tuning.
