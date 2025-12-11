@@ -1,1 +1,2 @@
-7
+[[7](https://github.com/irene23311/FEW-repo/tree/main/week%2007/learning%20log7)](https://github.com/irene23311/FEW-repo/tree/main/week%2007/learning%20log7)
+This learning log asks the user for words until they type "stop", stores the words in an array.
